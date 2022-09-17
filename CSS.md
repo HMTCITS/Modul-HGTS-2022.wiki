@@ -14,7 +14,7 @@ CSS atau Cascading Style Sheet merupakan format untuk tata letak halaman web. CS
 
 - 2019
 
-<img src="https://www.versionmuseum.com/images/websites/microsoft-website/microsoft-website%5E2019%5Ehomepage.jpg" alt="Evolusi-CSS" title="Evolusi-CSS" width="500">
+![CSS](https://user-images.githubusercontent.com/72655591/190864474-73aa65fc-fe99-4d73-aad8-12d1adafa6df.png)
 
 Source = https://www.versionmuseum.com/
 
