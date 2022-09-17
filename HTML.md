@@ -1,4 +1,4 @@
-# Kerangka HTML (19)
+# Kerangka HTML
 
     <!DOCTYPE html>
 
@@ -37,7 +37,7 @@ Contoh
 
     </html>
 
-# Bagian `<head>` (20)
+# Bagian `<head>`
 
 ### Judul Halaman
 
@@ -65,7 +65,7 @@ Tag `<meta>` selalu masuk ke dalam elemen `<head>`, dan biasanya digunakan untuk
 
     <meta></meta>
 
-# Meta(21)
+# Meta
 
 ```
 <head>
@@ -78,7 +78,7 @@ Tag `<meta>` selalu masuk ke dalam elemen `<head>`, dan biasanya digunakan untuk
 </head>
 ```
 
-# Bagian <body> (22)
+# Bagian <body>
 
 ### Text
 
@@ -100,7 +100,7 @@ Tag `<meta>` selalu masuk ke dalam elemen `<head>`, dan biasanya digunakan untuk
 
     <ul>, <ol>, <li>, <dl>, <dt>, <dd>
 
-# Bagian <body> (23)
+# Bagian <body> 
 
 ### Tabel
 
@@ -218,7 +218,7 @@ Menentukan informasi tambahan tentang suatu elemen. Gerakkan mouse ke arah title
     <p><abbr title="World Health Organization">WHO</abbr> was founded in 1948.</p>
     <p title="Free Web tutorials">W3Schools.com</p>
 
-# Text `<html>` (26)
+# Text `<html>` 
 
 #### Bold
 
@@ -235,7 +235,7 @@ Menentukan informasi tambahan tentang suatu elemen. Gerakkan mouse ke arah title
     <u></u>
     <ins></ins>
 
-# Heading `<html>` (27)
+# Heading `<html>` 
 
     <h1>ini adalah heading 1</h1>
     <h2>ini adalah heading 2</h2>
@@ -244,7 +244,7 @@ Menentukan informasi tambahan tentang suatu elemen. Gerakkan mouse ke arah title
     <h5>ini adalah heading 5</h5>
     <h6>ini adalah heading 6</h6>
 
-# List(28)
+# List
 
 Ordered List: list yang memiliki urutan. Tipe list terdiri dari A, I, 1.
 
@@ -270,7 +270,7 @@ Unordered List: list yang tidak memiliki urutan. Tipe list terdiri dari circle, 
     <li>Item 2</li>
 </ul>
 
-# Hyperlink(29)
+# Hyperlink
 
 Hyperlink merupakan salah satu tag HTML yang mampu membantu user menuju informasi lainnya.
 
@@ -284,7 +284,7 @@ Page Anchor = `<a href="#about">About!</a>`
 
 Contoh perbedaan tiap nilai pada atribut `target`: https://syedmaqsoodblr.github.io/Stack-Overflow-Answers/HTML%20Frames/iframe.html
 
-# Image(29)
+# Image
 
 Img merupakan salah satu tag HTML untuk menyematkan gambar di halaman web.
 
@@ -292,7 +292,7 @@ Img merupakan salah satu tag HTML untuk menyematkan gambar di halaman web.
 
 Nilai pada atribut `src` berupa path local atau link ke gambar yang dituju. Nilai pada atribut `alt` merupakan kalimat pengganti ketika gambar yang dituju tidak ada. Nilai pada atribut `title` akan muncul ketika kursor diarahkan ke gambar. Sedangkan `height` dan `width` merupakan ukuran gambar.
 
-# Table(30-31)
+# Table
 
 Table merupakan salah satu tag HTML untuk mengatur data ke dalam dalam tabel atau berbentuk baris dan kolom.
 
@@ -374,7 +374,7 @@ Table merupakan salah satu tag HTML untuk mengatur data ke dalam dalam tabel ata
     </tr>
 </table>
 
-# Form(32-33)
+# Form
 
 Form pada HTML digunakan untuk mengumpulkan input user. Input ini biasa nya dikirim ke server untuk diproses
 
@@ -479,6 +479,6 @@ Berikut ini contoh pembuatan form yang berisi beberapa input type:
 
 ![form](https://user-images.githubusercontent.com/72655591/190864068-39db40b5-56f4-47dc-a696-9153c0939351.png)
 
-# Character Entities (Tambahan)
+# Character Entities
 
 Terdapat beberapa character entities pada html, karakter tersebut bisa dilihat pada https://www.w3schools.com/html/html_entities.asp.
