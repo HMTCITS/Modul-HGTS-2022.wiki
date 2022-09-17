@@ -47,7 +47,7 @@ Dalam CSS, design dan layouting digambarkan dalam box model
 - Bisa mengatur ukuran dan posisi kotak tersebut
 - Bisa memberi warna / gambar sebagai background kotak tersebut
 
-# CSS BOX MODEL (56-61)
+# CSS BOX MODEL
 Di dalam CSS, apabila berbicara mengenai desain dan layout (tata letak) maka kita dapat menggunakan Box Model. Box Model ini pada dasarnya merupakan kotak yang membungkus setiap elemen HTML. Coba perhatikan gambar di bawah ini:<br><br>
 
 <img src="https://drive.google.com/uc?export=view&id=1-88ZyQ4Ewfn0BvwM8gIR_MNq39IgxG3w" alt="css-box-model"><br>
@@ -133,7 +133,7 @@ Terdapat beberapa style pada border, berikut merupakan contohnya:
 - hidden - Border tersembunyi
 
 
-# CSS FLOAT(62)
+# CSS FLOAT
 Float merupakan properti pada CSS untuk mengatur posisi sebuah elemen. Sebuah elemen dapat dipaksa untuk berada di sebelah kiri atau kanan dari parent/pembungkusnya dengan menggunakan properti ini.
 
 ### Text Wrapping
@@ -146,7 +146,7 @@ Membuat serangkaian gambar menjadi galeri<br>
 Membuat halaman memiliki beberapa kolom
 
 
-# CSS POSITION (63-65)
+# CSS POSITION
 Properti posisi menentukan jenis metode penentuan posisi yang digunakan untuk suatu elemen.
 Terdapat 5 posisi berbeda
 - static
