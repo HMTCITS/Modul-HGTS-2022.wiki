@@ -4,15 +4,15 @@ CSS atau Cascading Style Sheet merupakan format untuk tata letak halaman web. CS
 
 ### Evolusi CSS
 
-- 1994
+- **Tahun 1994**
 
-<img src="https://user-images.githubusercontent.com/72655591/190864581-704a73c9-e63c-40b1-b5f9-77f076390850.gif" width=500>
+<img src="https://user-images.githubusercontent.com/72655591/190864581-704a73c9-e63c-40b1-b5f9-77f076390850.gif" width=500><br><br>
 
-- 2002
+- **Tahun 2002** 
 
-<img src="https://user-images.githubusercontent.com/72655591/190864585-5db8d84b-8c78-4f85-a3a3-e95efc77d95b.jpg" width=500>
+<img src="https://user-images.githubusercontent.com/72655591/190864585-5db8d84b-8c78-4f85-a3a3-e95efc77d95b.jpg" width=500><br><br>
 
-- 2019
+- **Tahun 2019**
 
 <img src="https://user-images.githubusercontent.com/72655591/190864595-b1b7866d-22f8-4a44-8219-a855fd45b4fc.jpg" width=500>
 
