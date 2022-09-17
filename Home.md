@@ -51,15 +51,15 @@ Javascript adalah bahasa pemrograman (berjalan pada web browser) yang digunakan 
 
 ##### 2005
 
-<img src="https://www.versionmuseum.com/images/websites/youtube-website/webp/youtube-website%5E2005%5Ehomepage.webp" alt="Gambar-Youtube-2005" title="Gambar-Youtube-2005" width="700">
+![youtube-website-2005-homepage](https://user-images.githubusercontent.com/72655591/190864358-f8100f5f-77c0-45cb-ae2d-7333b87077a5.png)
 
 ##### 2012
 
-<img src="https://www.versionmuseum.com/images/websites/youtube-website/webp/youtube-website%5E2012%5Ehomepage.webp" alt="Gambar-Youtube-2005" title="Gambar-Youtube-2005" width="700">
+![youtube-website-2012-homepage](https://user-images.githubusercontent.com/72655591/190864365-04af25bb-0fc8-4994-8bfc-dca9a47e58ae.jpg)
 
 ##### 2019
 
-<img src="https://www.versionmuseum.com/images/websites/youtube-website/webp/youtube-website%5E2019%5Ehomepage.webp" alt="Gambar-Youtube-2005" title="Gambar-Youtube-2005" width="700">
+![youtube-website-2019-homepage](https://user-images.githubusercontent.com/72655591/190864369-c0d4b499-4126-41a2-ad28-a6d4c92de3b5.jpg)
 
 Referensi: https://www.versionmuseum.com/
 
@@ -560,7 +560,7 @@ Berikut ini contoh pembuatan form yang berisi beberapa input type:
     </body>
     </html>
 
-<img src="Assets/form.png" alt="Contoh-Form" title="Contoh-Form">
+![form](https://user-images.githubusercontent.com/72655591/190864427-fd1a3f43-2fc6-402f-bc67-a3cd9231ee28.png)
 
 # Character Entities (Tambahan)
 
@@ -574,15 +574,15 @@ CSS atau Cascading Style Sheet merupakan format untuk tata letak halaman web. CS
 
 - 1994
 
-<img src="https://www.versionmuseum.com/images/websites/microsoft-website/microsoft-website%5E1994%5Ehomepage.gif" alt="Evolusi-CSS" title="Evolusi-CSS" width="500">
+![css-1994](https://user-images.githubusercontent.com/72655591/190864581-704a73c9-e63c-40b1-b5f9-77f076390850.gif)
 
 - 2002
 
-<img src="https://www.versionmuseum.com/images/websites/microsoft-website/microsoft-website%5E2002%5Ehomepage.jpg" alt="Evolusi-CSS" title="Evolusi-CSS" width="500">
+![css-2002](https://user-images.githubusercontent.com/72655591/190864585-5db8d84b-8c78-4f85-a3a3-e95efc77d95b.jpg)
 
 - 2019
 
-<img src="https://www.versionmuseum.com/images/websites/microsoft-website/microsoft-website%5E2019%5Ehomepage.jpg" alt="Evolusi-CSS" title="Evolusi-CSS" width="500">
+![css-2019](https://user-images.githubusercontent.com/72655591/190864595-b1b7866d-22f8-4a44-8219-a855fd45b4fc.jpg)
 
 Source = https://www.versionmuseum.com/
 
@@ -594,7 +594,7 @@ Source = https://www.versionmuseum.com/
 
 Satu CSS dapat digunakan untuk banyak halaman HTML.
 
-<img src="Assets/CSS.png" alt="Evolusi-CSS" title="Evolusi-CSS" width="500">
+![CSS](https://user-images.githubusercontent.com/72655591/190864474-73aa65fc-fe99-4d73-aad8-12d1adafa6df.png)
 
 Satu halaman HTML dapat terlihat berbeda jika menggunakan CSS yang berbeda, contohnya dapat dilihat di <em>url</em> berikut: http://www.csszengarden.com/.
 
