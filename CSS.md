@@ -6,15 +6,15 @@ CSS atau Cascading Style Sheet merupakan format untuk tata letak halaman web. CS
 
 - 1994
 
-<img src="https://www.versionmuseum.com/images/websites/microsoft-website/microsoft-website%5E1994%5Ehomepage.gif" alt="Evolusi-CSS" title="Evolusi-CSS" width="500">
+![css-1994](https://user-images.githubusercontent.com/72655591/190864581-704a73c9-e63c-40b1-b5f9-77f076390850.gif)
 
 - 2002
 
-<img src="https://www.versionmuseum.com/images/websites/microsoft-website/microsoft-website%5E2002%5Ehomepage.jpg" alt="Evolusi-CSS" title="Evolusi-CSS" width="500">
+![css-2002](https://user-images.githubusercontent.com/72655591/190864585-5db8d84b-8c78-4f85-a3a3-e95efc77d95b.jpg)
 
 - 2019
 
-![CSS](https://user-images.githubusercontent.com/72655591/190864474-73aa65fc-fe99-4d73-aad8-12d1adafa6df.png)
+![css-2019](https://user-images.githubusercontent.com/72655591/190864595-b1b7866d-22f8-4a44-8219-a855fd45b4fc.jpg)
 
 Source = https://www.versionmuseum.com/
 
@@ -26,7 +26,7 @@ Source = https://www.versionmuseum.com/
 
 Satu CSS dapat digunakan untuk banyak halaman HTML.
 
-<img src="Assets/CSS.png" alt="Evolusi-CSS" title="Evolusi-CSS" width="500">
+![CSS](https://user-images.githubusercontent.com/72655591/190864474-73aa65fc-fe99-4d73-aad8-12d1adafa6df.png)
 
 Satu halaman HTML dapat terlihat berbeda jika menggunakan CSS yang berbeda, contohnya dapat dilihat di <em>url</em> berikut: http://www.csszengarden.com/.
 
