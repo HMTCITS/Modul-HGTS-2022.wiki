@@ -37,7 +37,7 @@ Contoh
 
     </html>
 
-# Bagian `<head>` (20)
+# Bagian `<head>`
 
 ### Judul Halaman
 
@@ -78,7 +78,7 @@ Tag `<meta>` selalu masuk ke dalam elemen `<head>`, dan biasanya digunakan untuk
 </head>
 ```
 
-# Bagian `<body>` (22-23)
+# Bagian `<body>`
 
 ### Text
 
@@ -216,7 +216,7 @@ Menentukan informasi tambahan tentang suatu elemen. Gerakkan mouse ke arah title
     <p><abbr title="World Health Organization">WHO</abbr> was founded in 1948.</p>
     <p title="Free Web tutorials">W3Schools.com</p>
 
-# Text `<html>` (25-26)
+# Text `<html>` 
 
 #### Bold
 
@@ -242,7 +242,7 @@ Menentukan informasi tambahan tentang suatu elemen. Gerakkan mouse ke arah title
     <h5>ini adalah heading 5</h5>
     <h6>ini adalah heading 6</h6>
 
-# List
+# List 
 
 Ordered List: list yang memiliki urutan. Tipe list terdiri dari A, I, 1.
 
@@ -372,7 +372,7 @@ Table merupakan salah satu tag HTML untuk mengatur data ke dalam dalam tabel ata
     </tr>
 </table>
 
-# Form (32-33)
+# Form 
 
 Form pada HTML digunakan untuk mengumpulkan input user. Input ini biasa nya dikirim ke server untuk diproses
 
