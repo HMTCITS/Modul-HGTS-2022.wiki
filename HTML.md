@@ -122,8 +122,6 @@ Tag `<meta>` selalu masuk ke dalam elemen `<head>`, dan biasanya digunakan untuk
 
     <div>, <span>
 
-# (24)
-
 ### Komentar
 
 \<!-- ini komentar dan tidak akan terbaca oleh program -->
