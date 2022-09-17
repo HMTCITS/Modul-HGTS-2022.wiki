@@ -1,4 +1,4 @@
-# Teknologi Informasi (4-8)
+# Teknologi Informasi
 
 <ul type="disc">
     <li>Software Development</li>
@@ -30,7 +30,7 @@
     <li>Kecerdasan Buatan (AI)</li>
 </ul>
 
-# HTML CSS & JS (15)
+# HTML CSS & JS
 
 ### HTML (Hyper Text Markup Language)
 
@@ -44,25 +44,25 @@ CSS adalah bahasa yang digunakan untuk mengatur tampilan elemen-elemen HTML. Den
 
 Javascript adalah bahasa pemrograman (berjalan pada web browser) yang digunakan untuk membuat halaman web yang lebih interaktif. Beberapa fungsi yang bisa anda tambahkan menggunakan Javascript seperti misalnya menampilkan elemen tertentu hanya pada browser tertentu saja, membuat fitur yang memungkinkan pengguna untuk dapat menyesuaikan ukuran font pada blog, dan lain sebagainya.
 
-# Evolusi Website (16)
+# Evolusi Website
 
 #### Youtube
 
 ##### 2005
 
-<img src="https://www.versionmuseum.com/images/websites/youtube-website/webp/youtube-website%5E2005%5Ehomepage.webp" alt="Gambar-Youtube-2005" title="Gambar-Youtube-2005" width="700">
+![youtube-website-2005-homepage](https://user-images.githubusercontent.com/72655591/190864358-f8100f5f-77c0-45cb-ae2d-7333b87077a5.png)
 
 ##### 2012
 
-<img src="https://www.versionmuseum.com/images/websites/youtube-website/webp/youtube-website%5E2012%5Ehomepage.webp" alt="Gambar-Youtube-2005" title="Gambar-Youtube-2005" width="700">
+![youtube-website-2012-homepage](https://user-images.githubusercontent.com/72655591/190864365-04af25bb-0fc8-4994-8bfc-dca9a47e58ae.jpg)
 
 ##### 2019
 
-<img src="https://www.versionmuseum.com/images/websites/youtube-website/webp/youtube-website%5E2019%5Ehomepage.webp" alt="Gambar-Youtube-2005" title="Gambar-Youtube-2005" width="700">
+![youtube-website-2019-homepage](https://user-images.githubusercontent.com/72655591/190864369-c0d4b499-4126-41a2-ad28-a6d4c92de3b5.jpg)
 
 Referensi: https://www.versionmuseum.com/
 
-# Text Editor (18)
+# Text Editor
 
 Notepad++
 
