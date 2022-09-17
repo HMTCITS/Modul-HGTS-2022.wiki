@@ -83,7 +83,7 @@ Penambahan CSS pada HTML dengan cara external akan dilakukan dengan mengaitkan f
 ### Font Styling
 - Font-Family
 Mengatur `jenis` font yang digunakan.<br>
-```
+```html
     <p style="font-family: 'Courier New', Courier, monospace;">
         Lorem ipsum dolor sit amet consectetur, adipisicing elit. Deleniti quae quod ipsa ipsum expedita, sunt velit veniam odio molestiae aliquam nam mollitia consequatur voluptatum, 
     </p>
@@ -96,7 +96,7 @@ Mengatur `jenis` font yang digunakan.<br>
 
 - Font-Size <br>
 Mengatur `ukuran` font. Satuan yang digunakan dalam properti ini adalah px, %, dan em.
-```
+```html
     <p style="font-size: large;">
         Lorem ipsum dolor sit amet consectetur, adipisicing elit. Deleniti quae quod ipsa ipsum expedita, sunt velit veniam odio molestiae aliquam nam mollitia consequatur voluptatum, 
     </p>
@@ -109,7 +109,7 @@ Mengatur `ukuran` font. Satuan yang digunakan dalam properti ini adalah px, %, d
 
 - Font-Weight <br>
 Mengatur `ketebalan` font. Contoh value yang dapat diisi dalam properti ini adalah lighter, normal, angka 100-900, bold, dan bolder.
-```
+```html
     <p style="font-weight: 700;">
         Lorem ipsum dolor sit amet consectetur, adipisicing elit. Deleniti quae quod ipsa ipsum expedita, sunt velit veniam odio molestiae aliquam nam mollitia consequatur voluptatum, 
     </p>
@@ -122,7 +122,7 @@ Mengatur `ketebalan` font. Contoh value yang dapat diisi dalam properti ini adal
 
 - Font-Variant <br>
 Mengubah font menjadi `small-caps`. Contoh value dalam properti ini adalah normal dan small-caps
-```
+```html
     <p style="font-variant: small-caps;">
         Lorem ipsum dolor sit amet consectetur, adipisicing elit. Deleniti quae quod ipsa ipsum expedita, sunt velit veniam odio molestiae aliquam nam mollitia consequatur voluptatum, 
     </p>
@@ -135,7 +135,7 @@ Mengubah font menjadi `small-caps`. Contoh value dalam properti ini adalah norma
 
 - Font-Style<br>
 Mengubah font menjadi bercetak `miring`. Contoh value lain yang dapat diisi dalam properti ini adalah normal dan oblique.
-```
+```html
     <p style="font-style: italic;">
         Lorem ipsum dolor sit amet consectetur, adipisicing elit. Deleniti quae quod ipsa ipsum expedita, sunt velit veniam odio molestiae aliquam nam mollitia consequatur voluptatum, 
     </p>
@@ -148,7 +148,7 @@ Mengubah font menjadi bercetak `miring`. Contoh value lain yang dapat diisi dala
 
 - Line Height<br>
 Mengatur `spasi` antar baris. Selain ditulis dengan angka, kita dapat juga menggunakan value normal, satuan px, dan satuan em.
-```
+```html
     <p style="line-height: 4;">
         Lorem ipsum dolor sit amet consectetur, adipisicing elit. Deleniti quae quod ipsa ipsum expedita, sunt velit veniam odio molestiae aliquam nam mollitia consequatur voluptatum, 
     </p>
@@ -162,13 +162,13 @@ Mengatur `spasi` antar baris. Selain ditulis dengan angka, kita dapat juga mengg
 ### Text Styling
 #### Komentar
 Pemberian komentar dapat sangat bermanfaat untuk memahami kode yang kita tulis. Kita dapat dengan mudah membuat komentar dengan shortcut `ctrl`+`/`.
-```
+```html
     <!-- INI JUDUL HALAMAN -->
     <title>Blog Pribadi</title>
 ```
 #### Color
 properti color digunakan untuk menspesifikkan warna teks. Terdapat 3 cara untuk menunjukkan warnanya, yakni nama warna (red, yellow, dll), hexadecimal (#ffffff, #ededed), dan RGB (rgb(0,50,175)). Contoh:
-```
+```html
 <h1 style="color: red;">HELLO WORLD!</h1>
 ```
 >Hasil:
@@ -176,7 +176,7 @@ properti color digunakan untuk menspesifikkan warna teks. Terdapat 3 cara untuk 
 
 #### Text-Align
 Digunakan untuk mengatur format paragraf / teks, seperti menjadi rata kiri, kanan, tengah, ataupun kanan-kiri. Contoh:
-```
+```html
     <p style="text-align: center;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus eaque autem quas! Nam nihil ipsum reprehenderit eum eos officia unde ab, similique tenetur maiores quod odio neque nesciunt, impedit quia optio accusantium necessitatibus nisi corporis quidem deserunt laudantium. Non, ea excepturi? Illo impedit velit adipisci, eaque, ullam doloremque commodi, iure quod voluptatem provident nobis perspiciatis odit distinctio sequi itaque fugiat similique nesciunt quo architecto accus</p>
     <p style="text-align: justify;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus eaque autem quas! Nam nihil ipsum reprehenderit eum eos officia unde ab, similique tenetur maiores quod odio neque nesciunt, impedit quia optio accusantium necessitatibus nisi corporis quidem deserunt laudantium. Non, ea excepturi? Illo impedit velit adipisci, eaque, ullam doloremque commodi, iure quod voluptatem provident nobis perspiciatis odit distinctio sequi itaque fugiat similique nesciunt quo architecto accus</p>
     <p style="text-align: left;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus eaque autem quas! Nam nihil ipsum reprehenderit eum eos officia unde ab, similique tenetur maiores quod odio neque nesciunt, impedit quia optio accusantium necessitatibus nisi corporis quidem deserunt laudantium. Non, ea excepturi? Illo impedit velit adipisci, eaque, ullam doloremque commodi, iure quod voluptatem provident nobis perspiciatis odit distinctio sequi itaque fugiat similique nesciunt quo architecto accus</p>
@@ -187,7 +187,7 @@ Digunakan untuk mengatur format paragraf / teks, seperti menjadi rata kiri, kana
 
 #### Text-Indent
 Digunakan untuk memberi indentasi pada paragraf / teks. Value dalam properti ini bisa dalam satuan px atau %.
-```
+```html
     <p style="text-indent: 100px;">
         Lorem ipsum dolor sit amet consectetur, adipisicing elit. Deleniti quae quod ipsa ipsum expedita, sunt velit veniam odio molestiae aliquam nam mollitia consequatur voluptatum, 
     </p>
@@ -200,7 +200,7 @@ Digunakan untuk memberi indentasi pada paragraf / teks. Value dalam properti ini
 
 #### Text-Decoration
 Mengatur dekorasi pada teks, seperti garis bawah, garis tengah, dll. Contoh:
-```
+```html
     <p style="text-decoration: underline;">
         Lorem ipsum dolor sit amet consectetur, adipisicing elit. Deleniti quae quod ipsa ipsum expedita, sunt velit veniam odio molestiae aliquam nam mollitia consequatur voluptatum, 
     </p>
@@ -213,7 +213,7 @@ Mengatur dekorasi pada teks, seperti garis bawah, garis tengah, dll. Contoh:
 
 #### Text-Transform
 Mengubah jenis huruf menjadi huruf kapital / tidak kapital
-```
+```html
     <p style="text-transform: capitalize;">
         Lorem ipsum dolor sit amet consectetur, adipisicing elit. Deleniti quae quod ipsa ipsum expedita, sunt velit veniam odio molestiae aliquam nam mollitia consequatur voluptatum, 
     </p>
@@ -226,7 +226,7 @@ Mengubah jenis huruf menjadi huruf kapital / tidak kapital
 
 #### Letter-Spacing
 Mengatur spasi antar huruf. Properti ini dapat diisi dengan value normal ataupun angka dengan satuan px.
-```
+```html
     <p style="letter-spacing: 10px;">
         Lorem ipsum dolor sit amet consectetur, adipisicing elit. Deleniti quae quod ipsa ipsum expedita, sunt velit veniam odio molestiae aliquam nam mollitia consequatur voluptatum, 
     </p>
@@ -239,7 +239,7 @@ Mengatur spasi antar huruf. Properti ini dapat diisi dengan value normal ataupun
 
 #### Word-Spacing
 Mengatur spasi antar kata. Kita dapat menggunakan value normal ataupun angka dengan satuan px, seperti contoh di bawah
-```
+```html
     <p style="word-spacing: 10px;">
         Lorem ipsum dolor sit amet consectetur, adipisicing elit. Deleniti quae quod ipsa ipsum expedita, sunt velit veniam odio molestiae aliquam nam mollitia consequatur voluptatum, 
     </p>
@@ -253,7 +253,7 @@ Mengatur spasi antar kata. Kita dapat menggunakan value normal ataupun angka den
 ### CSS Background
 #### Background-Color
 Mengatur warna pada background.
-```
+```html
     <p style="background-color: red;">
         Lorem ipsum dolor sit amet consectetur, adipisicing elit. Deleniti quae quod ipsa ipsum expedita, sunt velit veniam odio molestiae aliquam nam mollitia consequatur voluptatum, 
     </p>
@@ -263,7 +263,7 @@ Mengatur warna pada background.
 
 #### Background-Image
 Mengatur gambar yang akan digunakan pada background. file `background_bahan.jpg` dapat didownload pada file yang terlampir pada modul.
-```
+```html
     <p style="background-image: url('background_bahan.jpg'); height: 100px;">
         Lorem ipsum dolor sit amet consectetur, adipisicing elit. Deleniti quae quod ipsa ipsum expedita, sunt velit veniam odio molestiae aliquam nam mollitia consequatur voluptatum, 
     </p>
@@ -273,7 +273,7 @@ Mengatur gambar yang akan digunakan pada background. file `background_bahan.jpg`
 
 #### Background-Position
 Mengatur posisi gambar pada background
-```
+```html
     <p style="background-image: url('background_bahan.jpg'); height: 100px; background-position: center;">
         Lorem ipsum dolor sit amet consectetur, adipisicing elit. Deleniti quae quod ipsa ipsum expedita, sunt velit veniam odio molestiae aliquam nam mollitia consequatur voluptatum, 
     </p>
@@ -286,7 +286,7 @@ Mengatur posisi gambar pada background
 
 #### Background-Repeat
 Mengatur jenis pengulangan gambar pada background
-```
+```html
 <body  style="background-image: url('background_bahan.jpg'); height: 100px; background-position: center; background-repeat: repeat; color: white;">
     <p">
         Lorem ipsum dolor sit amet consectetur, adipisicing elit. Deleniti quae quod ipsa ipsum expedita, sunt velit veniam odio molestiae aliquam nam mollitia consequatur voluptatum, 
@@ -303,7 +303,7 @@ Mengatur jenis pengulangan gambar pada background
 
 ### CSS Pseudo Class
 Pseudo-class di CSS digunakan untuk mendefinisikan keadaan khusus dari suatu elemen. Pseudo-class ini dapat ditulis dengan sintaks berikut: `selector:pesudo-class { property: value; }`. Terdapat banyak Pesudo-class, yakni link, hover, active, visited, dll. Contoh:
-```
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -339,7 +339,7 @@ Pseudo-class di CSS digunakan untuk mendefinisikan keadaan khusus dari suatu ele
 Jika ada dua atau lebih aturan CSS yang bertentangan dan mengarah ke elemen yang sama, browser akan mengikuti beberapa aturan untuk menentukan mana yang paling spesifik.
 
 Spesifikasi bisa di anggap seperti skor/peringkat untuk menentukan style mana yang akan diterapkan ke dalam suatu elemen.
-```
+```css
         h1 {
             background-color: blue;
         }
