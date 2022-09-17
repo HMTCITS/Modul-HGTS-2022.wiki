@@ -477,7 +477,7 @@ Berikut ini contoh pembuatan form yang berisi beberapa input type:
     </body>
     </html>
 
-<img src="Assets/form.png" alt="Contoh-Form" title="Contoh-Form">
+<img src="form.png" alt="Contoh-Form" title="Contoh-Form">
 
 # Character Entities (Tambahan)
 
