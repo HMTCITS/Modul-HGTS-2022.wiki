@@ -37,7 +37,7 @@ Contoh
 
     </html>
 
-# Bagian `<head>`
+# Bagian `<head>` (20)
 
 ### Judul Halaman
 
