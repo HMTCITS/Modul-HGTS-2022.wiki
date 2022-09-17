@@ -29,3 +29,53 @@
     <li>Data Scientist</li>
     <li>Kecerdasan Buatan (AI)</li>
 </ul>
+
+# HTML CSS & JS (15)
+
+### HTML (Hyper Text Markup Language)
+
+HTML adalah bahasa markup yang digunakan untuk membuat Halaman web. HTML adalah markup yang digunakan untuk mendefinisikan struktur halaman web. Seperti misalnya membuat elemen paragraf, gambar, link dan lain sebagainya. HTML tersusun atas elemen-elemen HTML. Elemen html didefinisikan dengan tag-tag HTML.
+
+### CSS (Cascading Style Sheet)
+
+CSS adalah bahasa yang digunakan untuk mengatur tampilan elemen-elemen HTML. Dengan CSS, kita dapat memberikan warna background, border, mengatur posisi elemen, ukuran font dan lain sebagainya.
+
+### JS (JavaScript)
+
+Javascript adalah bahasa pemrograman (berjalan pada web browser) yang digunakan untuk membuat halaman web yang lebih interaktif. Beberapa fungsi yang bisa anda tambahkan menggunakan Javascript seperti misalnya menampilkan elemen tertentu hanya pada browser tertentu saja, membuat fitur yang memungkinkan pengguna untuk dapat menyesuaikan ukuran font pada blog, dan lain sebagainya.
+
+# Evolusi Website (16)
+
+#### Youtube
+
+##### 2005
+
+<img src="https://www.versionmuseum.com/images/websites/youtube-website/webp/youtube-website%5E2005%5Ehomepage.webp" alt="Gambar-Youtube-2005" title="Gambar-Youtube-2005" width="700">
+
+##### 2012
+
+<img src="https://www.versionmuseum.com/images/websites/youtube-website/webp/youtube-website%5E2012%5Ehomepage.webp" alt="Gambar-Youtube-2005" title="Gambar-Youtube-2005" width="700">
+
+##### 2019
+
+<img src="https://www.versionmuseum.com/images/websites/youtube-website/webp/youtube-website%5E2019%5Ehomepage.webp" alt="Gambar-Youtube-2005" title="Gambar-Youtube-2005" width="700">
+
+Referensi: https://www.versionmuseum.com/
+
+# Text Editor (18)
+
+Notepad++
+
+<img src="https://notepad-plus-plus.org/images/logo.svg" alt="Gambar-Youtube-2005" title="Gambar-Youtube-2005" width="200">
+
+Visual Studio Code
+
+<img src="https://storage.googleapis.com/kotakode-prod-public/images/8b5b4ffa-a442-40b0-8e98-01a8c967a1bf-vscode.png" alt="Gambar-Youtube-2005" title="Gambar-Youtube-2005" width="200">
+
+Sublime Text
+
+<img src="https://cdn.worldvectorlogo.com/logos/sublime-text.svg" alt="Gambar-Youtube-2005" title="Gambar-Youtube-2005" width="200">
+
+Atom
+
+<img src="https://www.nesabamedia.com/wp-content/uploads/2019/08/Atom-Logo-1.png" alt="Gambar-Youtube-2005" title="Gambar-Youtube-2005" width="200">
