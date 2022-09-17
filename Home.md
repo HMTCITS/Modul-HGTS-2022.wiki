@@ -6,4 +6,4 @@ Berikut materi yang ada di modul ini :
 3. <a href="https://github.com/HMTCITS/Modul-HGTS-2022/wiki/3.-CSS"> Cascading Style Sheets (CSS) </a>
 4. <a href="https://github.com/HMTCITS/Modul-HGTS-2022/wiki/4.-Basic-Layouting"> Basic Layouting </a>
 5. <a href="https://github.com/HMTCITS/Modul-HGTS-2022/wiki/5.-Tailwind"> Tailwind </a>
-5. <a href="https://github.com/HMTCITS/Modul-HGTS-2022/wiki/6.-Project"> Demo </a>
+6. <a href="https://github.com/HMTCITS/Modul-HGTS-2022/wiki/6.-Project"> Demo </a>
