@@ -477,12 +477,8 @@ Berikut ini contoh pembuatan form yang berisi beberapa input type:
     </body>
     </html>
 
-<img src="https://github.com/HMTCITS/Modul-HGTS-2022/blob/main/Assets/form.png?raw=true" alt="Contoh-Form" title="Contoh-Form">
+![form](https://user-images.githubusercontent.com/72655591/190864068-39db40b5-56f4-47dc-a696-9153c0939351.png)
 
 # Character Entities (Tambahan)
 
 Terdapat beberapa character entities pada html, karakter tersebut bisa dilihat pada https://www.w3schools.com/html/html_entities.asp.
-
-# CSS(35-42)
-
-CSS atau Cascading Style Sheet merupakan format untuk tata letak halaman web. CSS mengatur bagaimana elemen HTML ditampilkan di layar, dengan kata lain CSS mengatur <em>style</em> atau gaya pada halaman website. CSS dapat mengatur warna elemen, ukuran elemen, posisi elemen, dan lain-lain.
