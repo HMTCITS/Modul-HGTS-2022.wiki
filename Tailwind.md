@@ -1,4 +1,4 @@
-# Tailwind (66-69)
+# Tailwind
 Sebelum berkenalan dengan tailwind, kamu perlu mengetahui istilah <b>framework</b>. 
 Framework merupakan sebuah kerangka kerja yang digunakan untuk mengembangkan website.
 Tailwind css adalah css framework yang menawarkan konsep baru dengan konsep utility first di mana kita tidak perlu lagi memikirkan nama kelas untuk komponen HTMLnya.
