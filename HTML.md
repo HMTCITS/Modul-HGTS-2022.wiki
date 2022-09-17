@@ -477,7 +477,7 @@ Berikut ini contoh pembuatan form yang berisi beberapa input type:
     </body>
     </html>
 
-<img src="[form.png](https://github.com/HMTCITS/Modul-HGTS-2022/blob/main/Assets/form.png?raw=true)" alt="Contoh-Form" title="Contoh-Form">
+<img src="https://github.com/HMTCITS/Modul-HGTS-2022/blob/main/Assets/form.png?raw=true" alt="Contoh-Form" title="Contoh-Form">
 
 # Character Entities (Tambahan)
 
