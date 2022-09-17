@@ -37,7 +37,7 @@ Contoh
 
     </html>
 
-# Bagian `<head>`
+# Bagian `<head>` (20)
 
 ### Judul Halaman
 
@@ -78,7 +78,7 @@ Tag `<meta>` selalu masuk ke dalam elemen `<head>`, dan biasanya digunakan untuk
 </head>
 ```
 
-# Bagian <body>
+# Bagian `<body>` (22-23)
 
 ### Text
 
@@ -99,8 +99,6 @@ Tag `<meta>` selalu masuk ke dalam elemen `<head>`, dan biasanya digunakan untuk
 ### List (Bullets & Numbering)
 
     <ul>, <ol>, <li>, <dl>, <dt>, <dd>
-
-# Bagian <body> 
 
 ### Tabel
 
@@ -218,7 +216,7 @@ Menentukan informasi tambahan tentang suatu elemen. Gerakkan mouse ke arah title
     <p><abbr title="World Health Organization">WHO</abbr> was founded in 1948.</p>
     <p title="Free Web tutorials">W3Schools.com</p>
 
-# Text `<html>` 
+# Text `<html>` (25-26)
 
 #### Bold
 
@@ -374,7 +372,7 @@ Table merupakan salah satu tag HTML untuk mengatur data ke dalam dalam tabel ata
     </tr>
 </table>
 
-# Form
+# Form (32-33)
 
 Form pada HTML digunakan untuk mengumpulkan input user. Input ini biasa nya dikirim ke server untuk diproses
 
@@ -477,7 +475,7 @@ Berikut ini contoh pembuatan form yang berisi beberapa input type:
     </body>
     </html>
 
-![form](https://user-images.githubusercontent.com/72655591/190864068-39db40b5-56f4-47dc-a696-9153c0939351.png)
+<img src="https://user-images.githubusercontent.com/72655591/190864068-39db40b5-56f4-47dc-a696-9153c0939351.png">
 
 # Character Entities
 
