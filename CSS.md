@@ -6,15 +6,15 @@ CSS atau Cascading Style Sheet merupakan format untuk tata letak halaman web. CS
 
 - 1994
 
-![css-1994](https://user-images.githubusercontent.com/72655591/190864581-704a73c9-e63c-40b1-b5f9-77f076390850.gif)
+![css-1994](https://user-images.githubusercontent.com/72655591/190864581-704a73c9-e63c-40b1-b5f9-77f076390850.gif | width=500)
 
 - 2002
 
-![css-2002](https://user-images.githubusercontent.com/72655591/190864585-5db8d84b-8c78-4f85-a3a3-e95efc77d95b.jpg)
+![css-2002](https://user-images.githubusercontent.com/72655591/190864585-5db8d84b-8c78-4f85-a3a3-e95efc77d95b.jpg | width=500)
 
 - 2019
 
-![css-2019](https://user-images.githubusercontent.com/72655591/190864595-b1b7866d-22f8-4a44-8219-a855fd45b4fc.jpg)
+![css-2019](https://user-images.githubusercontent.com/72655591/190864595-b1b7866d-22f8-4a44-8219-a855fd45b4fc.jpg | width=500)
 
 Source = https://www.versionmuseum.com/
 
