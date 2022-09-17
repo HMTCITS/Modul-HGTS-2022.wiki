@@ -50,15 +50,15 @@ Javascript adalah bahasa pemrograman (berjalan pada web browser) yang digunakan 
 
 ##### 2005
 
-![youtube-website-2005-homepage](https://user-images.githubusercontent.com/72655591/190864358-f8100f5f-77c0-45cb-ae2d-7333b87077a5.png)
+<img src="https://user-images.githubusercontent.com/72655591/190864358-f8100f5f-77c0-45cb-ae2d-7333b87077a5.png" width=500>
 
 ##### 2012
 
-![youtube-website-2012-homepage](https://user-images.githubusercontent.com/72655591/190864365-04af25bb-0fc8-4994-8bfc-dca9a47e58ae.jpg)
+<img src="https://user-images.githubusercontent.com/72655591/190864365-04af25bb-0fc8-4994-8bfc-dca9a47e58ae.jpg" width=500>
 
 ##### 2019
 
-![youtube-website-2019-homepage](https://user-images.githubusercontent.com/72655591/190864369-c0d4b499-4126-41a2-ad28-a6d4c92de3b5.jpg)
+<img src="https://user-images.githubusercontent.com/72655591/190864369-c0d4b499-4126-41a2-ad28-a6d4c92de3b5.jpg" width=500>
 
 Referensi: https://www.versionmuseum.com/
 
